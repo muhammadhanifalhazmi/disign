@@ -1,0 +1,51 @@
+name: disign
+description: Digital Certificate Management Mobile App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.1
+  firebase_database: ^12.0.0
+  
+  # UI & Navigation
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.3.0
+  font_awesome_flutter: ^10.9.0
+  
+  # Crypto & Security
+  crypto: ^3.0.6
+  pointycastle: ^4.0.0
+  asn1lib: ^1.6.5
+  
+  # PDF & File Handling
+  pdf: ^3.11.3
+  path_provider: ^2.1.5
+  file_picker: ^10.3.1
+  
+  # Storage & Preferences
+  shared_preferences: ^2.5.3
+  
+  # Utilities
+  intl: ^0.20.2
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+
+flutter:  
+  assets:
+    - assets/icon.png
+uses-material-design: true
+
